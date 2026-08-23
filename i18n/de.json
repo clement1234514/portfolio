@@ -1,0 +1,71 @@
+{
+  "meta": { "title": "Clement Yipdi – Informatik-Student & Entwickler" },
+  "nav": {
+    "about": "Über mich",
+    "stack": "Tech-Stack",
+    "projects": "Projekte",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "badge": "Verfügbar für Praktikum & Werkstudium",
+    "hi": "Hi, ich bin",
+    "name": "Clement Yipdi",
+    "roles": ["Informatik-Student", "Full-Stack-Entwickler", "Data-Analytics-Enthusiast"],
+    "desc": "Ich baue moderne Web-Apps und interaktive Datenvisualisierungen – von der Datenbank bis zum UI.",
+    "cta_projects": "Meine Projekte ansehen",
+    "cta_contact": "Kontakt"
+  },
+  "about": {
+    "label": "Über mich",
+    "sub": "Wer ich bin und was mich antreibt",
+    "p1": "Ich studiere Informatik (B.Sc.) im 4. Semester mit Schwerpunkt Cloud & Mobile Computing sowie KI-gestützte Systeme. Früh habe ich mich auf Full-Stack-Entwicklung und Datenvisualisierung spezialisiert – von relationalen Datenbanken über Backend-APIs bis zu modernen Frontend-Frameworks.",
+    "p2": "Was mich antreibt: komplexe Probleme in elegante, wartbare Lösungen übersetzen. Ob Bestellplattform mit Echtzeit-Tracking, interaktive Karte oder modulare Java-Anwendung – ich liebe es, Produkte zu bauen, die wirklich funktionieren.",
+    "languages": {
+      "title": "Sprachen",
+      "items": [
+        { "name": "Französisch", "level": "Muttersprache (C2)" },
+        { "name": "Deutsch", "level": "Fließend (C1)" },
+        { "name": "Englisch", "level": "Gut (B2)" }
+      ]
+    },
+    "stats": [
+      { "title": "4. Semester", "desc": "Informatik (B.Sc.) – Cloud & Mobile Computing, KI-Systeme" },
+      { "title": "Full-Stack", "desc": "Von der Datenbank bis zur UI – APIs, Auth, Deployment" },
+      { "title": "Data & Viz", "desc": "Interaktive Dashboards und Visualisierungen mit D3.js" },
+      { "title": "Deployment", "desc": "GitHub Pages, Vercel & CI/CD – schnell produktiv" }
+    ]
+  },
+  "stack": {
+    "label": "Tech-Stack",
+    "sub": "Technologien & Tools, die ich täglich nutze",
+    "groups": ["Sprachen", "Web & Backend", "Analytics", "Tools"]
+  },
+  "projects": {
+    "label": "Projekte",
+    "sub": "Eine Auswahl meiner Arbeiten",
+    "repo": "Repository",
+    "live": "Live-Demo",
+    "items": [
+      { "tag": "Full-Stack · E-Commerce", "title": "CFC-Fastfood", "desc": "Bestellplattform für „Cameroon Fried Chicken“ mit Echtzeit-Bestellverfolgung via Socket.IO, simuliertem Mobile-Money-Checkout, Admin-Dashboard und 26 Produkten." },
+      { "tag": "Data Visualization", "title": "Olympia Medaillen", "desc": "Interaktive Choropleth-Karte (D3.js) der erfolgreichsten europäischen Nationen bei den Sommerspielen 1996–2024 – inkl. Deutschland-Vergleich." },
+      { "tag": "E-Commerce · Design", "title": "SuDaGum", "desc": "Hochwertige Produktseite für Premium-Gummi-Arabicum: Produktgalerie, USP-Bar, B2B-Sektion und Feedback-Modal – gebaut mit Next.js & Tailwind." },
+      { "tag": "Logikspiel", "title": "Supercode – Mastermind", "desc": "Moderne Adaption des Klassikers: 4-stelligen Farbcode knacken mit Feedback-Pins, Verlaufshistorie und Hilfefunktion – pure JavaScript-Logik." },
+      { "tag": "Spiel · Testing", "title": "Sudoku", "desc": "Vollständiges Sudoku in TypeScript: drei Schwierigkeitsgrade, Notizfunktion, Validierung – modular aufgebaut und mit Vitest getestet." },
+      { "tag": "Desktop · Java", "title": "PizzaPronto", "desc": "Modulare Pizzeria-Verwaltung mit Swing-Oberfläche: Menü-, Küchen- und Lieferverwaltung nach klarer Schichtenarchitektur." }
+    ]
+  },
+  "contact": {
+    "label": "Kontakt",
+    "sub": "Lass uns zusammenarbeiten",
+    "form_name": "Name",
+    "form_name_ph": "Dein Name",
+    "form_email": "E-Mail",
+    "form_msg": "Nachricht",
+    "form_msg_ph": "Worum geht es?",
+    "send": "Nachricht senden",
+    "direct": "oder direkt per E-Mail:"
+  },
+  "footer": {
+    "note": "Gebaut mit HTML, CSS & JavaScript"
+  }
+}

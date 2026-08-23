@@ -1,0 +1,71 @@
+{
+  "meta": { "title": "Clement Yipdi – Étudiant en informatique & développeur" },
+  "nav": {
+    "about": "À propos",
+    "stack": "Tech Stack",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Disponible pour stage & job étudiant",
+    "hi": "Salut, je suis",
+    "name": "Clement Yipdi",
+    "roles": ["Étudiant en informatique", "Développeur Full-Stack", "Passionné de Data Analytics"],
+    "desc": "Je crée des applications web modernes et des visualisations de données interactives – de la base de données jusqu'à l'interface.",
+    "cta_projects": "Voir mes projets",
+    "cta_contact": "Me contacter"
+  },
+  "about": {
+    "label": "À propos",
+    "sub": "Qui je suis et ce qui me motive",
+    "p1": "Je suis étudiant en informatique (B.Sc.) au 4e semestre, avec une spécialisation en Cloud & Mobile Computing et systèmes basés sur l'IA. Très tôt, je me suis concentré sur le développement full-stack et la visualisation de données – des bases de données relationnelles aux API backend, jusqu'aux frameworks frontend modernes.",
+    "p2": "Ce qui me motive : transformer des problèmes complexes en solutions élégantes et maintenables. Que ce soit une plateforme de commande avec suivi en temps réel, une carte interactive ou une application Java modulaire – j'adore construire des produits qui fonctionnent vraiment.",
+    "languages": {
+      "title": "Langues",
+      "items": [
+        { "name": "Français", "level": "Langue maternelle (C2)" },
+        { "name": "Allemand", "level": "Courant (C1)" },
+        { "name": "Anglais", "level": "Bon niveau (B2)" }
+      ]
+    },
+    "stats": [
+      { "title": "4e semestre", "desc": "Informatique (B.Sc.) – Cloud & Mobile Computing, systèmes IA" },
+      { "title": "Full-Stack", "desc": "De la base de données à l'UI – API, authentification, déploiement" },
+      { "title": "Data & Viz", "desc": "Tableaux de bord interactifs avec D3.js" },
+      { "title": "Déploiement", "desc": "GitHub Pages, Vercel & CI/CD – mise en production rapide" }
+    ]
+  },
+  "stack": {
+    "label": "Tech Stack",
+    "sub": "Technologies & outils que j'utilise au quotidien",
+    "groups": ["Langages", "Web & Backend", "Analytics", "Outils"]
+  },
+  "projects": {
+    "label": "Projets",
+    "sub": "Une sélection de mes réalisations",
+    "repo": "Référentiel",
+    "live": "Démo live",
+    "items": [
+      { "tag": "Full-Stack · E-Commerce", "title": "CFC-Fastfood", "desc": "Plateforme de commande pour « Cameroon Fried Chicken » avec suivi des commandes en temps réel via Socket.IO, paiement Mobile Money simulé, tableau de bord admin et 26 produits." },
+      { "tag": "Visualisation de données", "title": "Médailles olympiques", "desc": "Carte choroplèthe interactive (D3.js) des nations européennes les plus performantes aux Jeux d'été 1996–2024 – avec comparaison pour l'Allemagne." },
+      { "tag": "E-Commerce · Design", "title": "SuDaGum", "desc": "Page produit haut de gamme pour la gomme arabique premium : galerie produits, barre USP, section B2B et modal de feedback – réalisée avec Next.js & Tailwind." },
+      { "tag": "Jeu de logique", "title": "Supercode – Mastermind", "desc": "Reprise moderne du classique : déchiffrer un code à 4 couleurs avec pastilles d'indice, historique des essais et aide – logique JavaScript pure." },
+      { "tag": "Jeu · Tests", "title": "Sudoku", "desc": "Sudoku complet en TypeScript : trois niveaux de difficulté, mode notes, validation – architecture modulaire et tests avec Vitest." },
+      { "tag": "Desktop · Java", "title": "PizzaPronto", "desc": "Gestion modulaire d'une pizzeria avec interface Swing : menus, cuisine et livraisons selon une architecture en couches claire." }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "sub": "Travaillons ensemble",
+    "form_name": "Nom",
+    "form_name_ph": "Votre nom",
+    "form_email": "E-mail",
+    "form_msg": "Message",
+    "form_msg_ph": "De quoi s'agit-il ?",
+    "send": "Envoyer le message",
+    "direct": "ou contactez-moi directement par e-mail :"
+  },
+  "footer": {
+    "note": "Construit avec HTML, CSS & JavaScript"
+  }
+}

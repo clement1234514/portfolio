@@ -1,0 +1,71 @@
+{
+  "meta": { "title": "Clement Yipdi – Computer Science Student & Developer" },
+  "nav": {
+    "about": "About",
+    "stack": "Tech Stack",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Available for internships & working student roles",
+    "hi": "Hi, I'm",
+    "name": "Clement Yipdi",
+    "roles": ["Computer Science Student", "Full-Stack Developer", "Data Analytics Enthusiast"],
+    "desc": "I build modern web apps and interactive data visualizations – from database to UI.",
+    "cta_projects": "View my projects",
+    "cta_contact": "Contact"
+  },
+  "about": {
+    "label": "About",
+    "sub": "Who I am and what drives me",
+    "p1": "I'm a Computer Science student (B.Sc.) in my 4th semester, focusing on Cloud & Mobile Computing and AI-powered systems. Early on, I specialized in full-stack development and data visualization – from relational databases and backend APIs to modern frontend frameworks.",
+    "p2": "What drives me: translating complex problems into elegant, maintainable solutions. Whether it's an ordering platform with real-time tracking, an interactive map, or a modular Java application – I love building products that actually work.",
+    "languages": {
+      "title": "Languages",
+      "items": [
+        { "name": "French", "level": "Native (C2)" },
+        { "name": "German", "level": "Fluent (C1)" },
+        { "name": "English", "level": "Good (B2)" }
+      ]
+    },
+    "stats": [
+      { "title": "4th Semester", "desc": "Computer Science (B.Sc.) – Cloud & Mobile Computing, AI Systems" },
+      { "title": "Full-Stack", "desc": "From database to UI – APIs, auth, deployment" },
+      { "title": "Data & Viz", "desc": "Interactive dashboards and visualizations with D3.js" },
+      { "title": "Deployment", "desc": "GitHub Pages, Vercel & CI/CD – shipping fast" }
+    ]
+  },
+  "stack": {
+    "label": "Tech Stack",
+    "sub": "Technologies & tools I use every day",
+    "groups": ["Languages", "Web & Backend", "Analytics", "Tools"]
+  },
+  "projects": {
+    "label": "Projects",
+    "sub": "A selection of my work",
+    "repo": "Repository",
+    "live": "Live Demo",
+    "items": [
+      { "tag": "Full-Stack · E-Commerce", "title": "CFC-Fastfood", "desc": "Ordering platform for “Cameroon Fried Chicken” with real-time order tracking via Socket.IO, simulated Mobile Money checkout, admin dashboard and 26 products." },
+      { "tag": "Data Visualization", "title": "Olympic Medals", "desc": "Interactive choropleth map (D3.js) of Europe's most successful nations at the Summer Games 1996–2024 – including a Germany comparison." },
+      { "tag": "E-Commerce · Design", "title": "SuDaGum", "desc": "High-end product page for premium gum arabic: product gallery, USP bar, B2B section and feedback modal – built with Next.js & Tailwind." },
+      { "tag": "Logic Game", "title": "Supercode – Mastermind", "desc": "Modern take on the classic: crack a 4-color code with feedback pins, guess history and a hint system – pure JavaScript logic." },
+      { "tag": "Game · Testing", "title": "Sudoku", "desc": "Full Sudoku game in TypeScript: three difficulty levels, notes mode, validation – built modularly and tested with Vitest." },
+      { "tag": "Desktop · Java", "title": "PizzaPronto", "desc": "Modular pizzeria management with a Swing interface: menu, kitchen and delivery management following a clean layered architecture." }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "sub": "Let's work together",
+    "form_name": "Name",
+    "form_name_ph": "Your name",
+    "form_email": "Email",
+    "form_msg": "Message",
+    "form_msg_ph": "What's it about?",
+    "send": "Send message",
+    "direct": "or reach me directly via email:"
+  },
+  "footer": {
+    "note": "Built with HTML, CSS & JavaScript"
+  }
+}
