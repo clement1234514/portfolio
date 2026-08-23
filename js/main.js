@@ -144,6 +144,61 @@
   /* ===== YEAR ===== */
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  /* ===== LIGHTBOX: 1:1 IMAGE ZOOM ===== */
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightboxImg');
+  var lastFocused = null;
+
+  function fitLightboxImage() {
+    if (!lightboxImg.complete || !lightboxImg.naturalWidth) return;
+    var nw = lightboxImg.naturalWidth;
+    var nh = lightboxImg.naturalHeight;
+    var maxW = window.innerWidth * 0.92;
+    var maxH = window.innerHeight * 0.86;
+    var scale = Math.min(1, maxW / nw, maxH / nh);
+    lightboxImg.style.width = Math.round(nw * scale) + 'px';
+    lightboxImg.style.height = Math.round(nh * scale) + 'px';
+  }
+
+  function openLightbox(img) {
+    lastFocused = img;
+    lightboxImg.onload = fitLightboxImage;
+    lightboxImg.alt = img.alt;
+    lightboxImg.src = img.currentSrc || img.src;
+    if (lightboxImg.complete) fitLightboxImage();
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    if (!lightbox.classList.contains('open')) return;
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    lightboxImg.src = '';
+    if (lastFocused) lastFocused.focus({ preventScroll: true });
+    lastFocused = null;
+  }
+
+  document.querySelectorAll('.project-media img').forEach(function (img) {
+    img.setAttribute('tabindex', '0');
+    img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', img.alt + ' – vergrößern');
+    img.addEventListener('click', function () { openLightbox(img); });
+    img.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(img); }
+    });
+  });
+
+  lightbox.addEventListener('click', closeLightbox);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+  window.addEventListener('resize', function () {
+    if (lightbox.classList.contains('open')) fitLightboxImage();
+  });
+
   /* ===== INIT ===== */
   window.I18N.init();
 })();
