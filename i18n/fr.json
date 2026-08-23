@@ -11,7 +11,7 @@
     "hi": "Salut, je suis",
     "name": "Clement Yipdi",
     "roles": ["Étudiant en informatique", "Développeur Full-Stack", "Passionné de Data Analytics"],
-    "desc": "Je crée des applications web modernes et des visualisations de données interactives – de la base de données jusqu'à l'interface.",
+    "desc": "Je crée des applications web modernes et des visualisations de données interactives et je souhaite approfondir l'architecture logicielle et l'analyse de données.",
     "cta_projects": "Voir mes projets",
     "cta_contact": "Me contacter"
   },
@@ -23,9 +23,9 @@
     "languages": {
       "title": "Langues",
       "items": [
-        { "name": "Français", "level": "Langue maternelle (C2)" },
-        { "name": "Allemand", "level": "Courant (C1)" },
-        { "name": "Anglais", "level": "Bon niveau (B2)" }
+        { "name": "Allemand", "level": "(C1)" },
+        { "name": "Anglais", "level": "(B2)" },
+        { "name": "Français", "level": "(C2)" }
       ]
     },
     "stats": [

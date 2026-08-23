@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Clement Yipdi – Informatik-Student, Full-Stack-Entwickler & Data-Analytics-Enthusiast." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <title>Clement Yipdi – Informatik-Student & Entwickler</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,7 +28,19 @@
   <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="nav-inner container">
-      <a href="#home" class="logo">C<span>Y</span>.</a>
+      <a href="#home" class="logo" aria-label="Clement Yipdi – Startseite">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg-cy" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0284c7"/>
+              <stop offset="1" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#lg-cy)" stroke-width="4"/>
+          <text x="32" y="42" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-1.5" fill="url(#lg-cy)">CY</text>
+        </svg>
+        <span class="logo-word">Clement Yipdi</span>
+      </a>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#about" data-i18n="nav.about">Über mich</a></li>
@@ -63,7 +77,7 @@
         <span class="hero-name gradient-text glow" data-i18n="hero.name">Clement Yipdi</span>
         <span class="typed-wrap"><span id="typed"></span><span class="caret" aria-hidden="true"></span></span>
       </h1>
-      <p class="hero-desc" data-i18n="hero.desc">Ich baue moderne Web-Apps und interaktive Datenvisualisierungen – von der Datenbank bis zum UI.</p>
+      <p class="hero-desc" data-i18n="hero.desc">Ich baue moderne Web-Apps und interaktive Datenvisualisierungen und will mich in Software Architektur und Analyse der Daten vertiefen.</p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary" data-i18n="hero.cta_projects">Meine Projekte ansehen</a>
         <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta_contact">Kontakt</a>
@@ -96,9 +110,9 @@
           <div class="langs">
             <h3 class="mini-title" data-i18n="about.languages.title">Sprachen</h3>
             <div class="lang-row">
-              <span class="chip lang-chip">🇫🇷 <strong data-i18n="about.languages.items.0.name">Französisch</strong><em data-i18n="about.languages.items.0.level">Muttersprache (C2)</em></span>
-              <span class="chip lang-chip">🇩🇪 <strong data-i18n="about.languages.items.1.name">Deutsch</strong><em data-i18n="about.languages.items.1.level">Fließend (C1)</em></span>
-              <span class="chip lang-chip">🇬🇧 <strong data-i18n="about.languages.items.2.name">Englisch</strong><em data-i18n="about.languages.items.2.level">Gut (B2)</em></span>
+              <span class="chip lang-chip">🇩🇪 <strong data-i18n="about.languages.items.0.name">Deutsch</strong><em data-i18n="about.languages.items.0.level">(C1)</em></span>
+              <span class="chip lang-chip">🇬🇧 <strong data-i18n="about.languages.items.1.name">Englisch</strong><em data-i18n="about.languages.items.1.level">(B2)</em></span>
+              <span class="chip lang-chip">🇫🇷 <strong data-i18n="about.languages.items.2.name">Französisch</strong><em data-i18n="about.languages.items.2.level">(C2)</em></span>
             </div>
           </div>
         </div>
@@ -137,28 +151,28 @@
         <article class="stack-card reveal">
           <div class="stack-head"><span class="stack-dot dot-violet"></span><h3 data-i18n="stack.groups.0">Sprachen</h3></div>
           <div class="chip-wrap">
-            <span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span>
+            <span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#python"/></svg>Python</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#java"/></svg>Java</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#javascript"/></svg>JavaScript</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#typescript"/></svg>TypeScript</span>
           </div>
         </article>
 
         <article class="stack-card reveal delay-1">
           <div class="stack-head"><span class="stack-dot dot-pink"></span><h3 data-i18n="stack.groups.1">Web &amp; Backend</h3></div>
           <div class="chip-wrap">
-            <span class="chip">Spring Boot</span><span class="chip">Node.js</span><span class="chip">D3.js</span><span class="chip">JavaFX</span>
+            <span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#springboot"/></svg>Spring Boot</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#node"/></svg>Node.js</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#d3"/></svg>D3.js</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#javafx"/></svg>JavaFX</span>
           </div>
         </article>
 
         <article class="stack-card reveal delay-2">
           <div class="stack-head"><span class="stack-dot dot-cyan"></span><h3 data-i18n="stack.groups.2">Analytics</h3></div>
           <div class="chip-wrap">
-            <span class="chip">Power BI</span><span class="chip">Supabase PostgreSQL</span><span class="chip">scikit-learn</span>
+            <span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#powerbi"/></svg>Power BI</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#supabase"/></svg>Supabase</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#postgresql"/></svg>PostgreSQL</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#sklearn"/></svg>scikit-learn</span>
           </div>
         </article>
 
         <article class="stack-card reveal delay-3">
           <div class="stack-head"><span class="stack-dot dot-teal"></span><h3 data-i18n="stack.groups.3">Tools</h3></div>
           <div class="chip-wrap">
-            <span class="chip">Git</span><span class="chip">PowerShell</span><span class="chip">VS Code</span>
+            <span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#git"/></svg>Git</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#powershell"/></svg>PowerShell</span><span class="chip"><svg class="chip-ic" aria-hidden="true"><use href="img/icons.svg#vscode"/></svg>VS Code</span>
           </div>
         </article>
       </div>

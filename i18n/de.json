@@ -11,7 +11,7 @@
     "hi": "Hi, ich bin",
     "name": "Clement Yipdi",
     "roles": ["Informatik-Student", "Full-Stack-Entwickler", "Data-Analytics-Enthusiast"],
-    "desc": "Ich baue moderne Web-Apps und interaktive Datenvisualisierungen – von der Datenbank bis zum UI.",
+    "desc": "Ich baue moderne Web-Apps und interaktive Datenvisualisierungen und will mich in Software Architektur und Analyse der Daten vertiefen.",
     "cta_projects": "Meine Projekte ansehen",
     "cta_contact": "Kontakt"
   },
@@ -23,9 +23,9 @@
     "languages": {
       "title": "Sprachen",
       "items": [
-        { "name": "Französisch", "level": "Muttersprache (C2)" },
-        { "name": "Deutsch", "level": "Fließend (C1)" },
-        { "name": "Englisch", "level": "Gut (B2)" }
+        { "name": "Deutsch", "level": "(C1)" },
+        { "name": "Englisch", "level": "(B2)" },
+        { "name": "Französisch", "level": "(C2)" }
       ]
     },
     "stats": [
