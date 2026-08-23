@@ -18,7 +18,7 @@
   "about": {
     "label": "Über mich",
     "sub": "Wer ich bin und was mich antreibt",
-    "p1": "Ich studiere Informatik (B.Sc.) im 4. Semester mit Schwerpunkt Cloud & Mobile Computing sowie KI-gestützte Systeme. Früh habe ich mich auf Full-Stack-Entwicklung und Datenvisualisierung spezialisiert – von relationalen Datenbanken über Backend-APIs bis zu modernen Frontend-Frameworks.",
+    "p1": "Ich studiere Informatik (B.Sc.) im 5. Semester mit Schwerpunkt Cloud & Mobile Computing sowie KI-gestützte Systeme. Früh habe ich mich auf Full-Stack-Entwicklung und Datenvisualisierung spezialisiert – von relationalen Datenbanken über Backend-APIs bis zu modernen Frontend-Frameworks.",
     "p2": "Was mich antreibt: komplexe Probleme in elegante, wartbare Lösungen übersetzen. Ob Bestellplattform mit Echtzeit-Tracking, interaktive Karte oder modulare Java-Anwendung – ich liebe es, Produkte zu bauen, die wirklich funktionieren.",
     "languages": {
       "title": "Sprachen",
@@ -29,7 +29,7 @@
       ]
     },
     "stats": [
-      { "title": "4. Semester", "desc": "Informatik (B.Sc.) – Cloud & Mobile Computing, KI-Systeme" },
+      { "title": "5. Semester", "desc": "Informatik (B.Sc.) – Cloud & Mobile Computing, KI-Systeme" },
       { "title": "Full-Stack", "desc": "Von der Datenbank bis zur UI – APIs, Auth, Deployment" },
       { "title": "Data & Viz", "desc": "Interaktive Dashboards und Visualisierungen mit D3.js" },
       { "title": "Deployment", "desc": "GitHub Pages, Vercel & CI/CD – schnell produktiv" }
@@ -46,12 +46,14 @@
     "repo": "Repository",
     "live": "Live-Demo",
     "items": [
-      { "tag": "Full-Stack · E-Commerce", "title": "CFC-Fastfood", "desc": "Bestellplattform für „Cameroon Fried Chicken“ mit Echtzeit-Bestellverfolgung via Socket.IO, simuliertem Mobile-Money-Checkout, Admin-Dashboard und 26 Produkten." },
-      { "tag": "Data Visualization", "title": "Olympia Medaillen", "desc": "Interaktive Choropleth-Karte (D3.js) der erfolgreichsten europäischen Nationen bei den Sommerspielen 1996–2024 – inkl. Deutschland-Vergleich." },
-      { "tag": "E-Commerce · Design", "title": "SuDaGum", "desc": "Hochwertige Produktseite für Premium-Gummi-Arabicum: Produktgalerie, USP-Bar, B2B-Sektion und Feedback-Modal – gebaut mit Next.js & Tailwind." },
-      { "tag": "Logikspiel", "title": "Supercode – Mastermind", "desc": "Moderne Adaption des Klassikers: 4-stelligen Farbcode knacken mit Feedback-Pins, Verlaufshistorie und Hilfefunktion – pure JavaScript-Logik." },
-      { "tag": "Spiel · Testing", "title": "Sudoku", "desc": "Vollständiges Sudoku in TypeScript: drei Schwierigkeitsgrade, Notizfunktion, Validierung – modular aufgebaut und mit Vitest getestet." },
-      { "tag": "Desktop · Java", "title": "PizzaPronto", "desc": "Modulare Pizzeria-Verwaltung mit Swing-Oberfläche: Menü-, Küchen- und Lieferverwaltung nach klarer Schichtenarchitektur." }
+      { "tag": "Data Science · Machine Learning", "title": "E-Commerce Analytics ML", "desc": "Machine-Learning-Analyse von E-Commerce-Verkaufsdaten: Datenaufbereitung, Prognosemodelle und ein interaktives Dashboard für klare Einblicke." },
+      { "tag": "Productivity · Full-Stack", "title": "ClickUp von Clement", "desc": "Persönlicher Task-Manager im ClickUp-Stil: Aufgaben anlegen, priorisieren und abhaken – mit eigener REST-API und persistenter Speicherung." },
+      { "tag": "Spiel · Testing", "title": "Sudoku Project", "desc": "Vollständiges Sudoku in TypeScript: drei Schwierigkeitsgrade, Notizfunktion, Validierung – modular aufgebaut und mit Vitest getestet." },
+      { "tag": "Full-Stack · E-Commerce", "title": "CFC Fastfood", "desc": "Bestellplattform für „Cameroon Fried Chicken“ mit Echtzeit-Bestellverfolgung via Socket.IO, simuliertem Mobile-Money-Checkout, Admin-Dashboard und 26 Produkten." },
+      { "tag": "Data Visualization", "title": "Olympische Beleg", "desc": "Interaktive Choropleth-Karte (D3.js) der erfolgreichsten europäischen Nationen bei den Sommerspielen 1996–2024 – inkl. Deutschland-Vergleich." },
+      { "tag": "Logikspiel", "title": "Supercode", "desc": "Moderne Adaption des Mastermind-Klassikers: 4-stelligen Farbcode knacken mit Feedback-Pins, Verlaufshistorie und Hilfefunktion – pure JavaScript-Logik." },
+      { "tag": "E-Commerce · Design", "title": "SudaGum", "desc": "Hochwertige Produktseite für Premium-Gummi-Arabicum: Produktgalerie, USP-Bar, B2B-Sektion und Feedback-Modal – gebaut mit Next.js & Tailwind." },
+      { "tag": "Web-App · Health", "title": "BMI Calculator (bmi.js)", "desc": "Schlanker BMI-Rechner als Single-Page-App: Eingabevalidierung, sofortige Auswertung mit Gewichtsklassen – leichtgewichtig und responsiv." }
     ]
   },
   "contact": {
