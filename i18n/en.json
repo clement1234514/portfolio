@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "Clement Yipdi – Computer Science Student & Developer"
+  },
+  "nav": {
+    "skills": "Skills",
+    "proficiency": "Proficiency",
+    "education": "Education",
+    "experience": "Experience",
+    "certificates": "Certificates",
+    "projects": "Projects",
+    "languages": "Languages",
+    "contact": "Contact"
+  },
+  "hero": {
+    "hi": "Hi, I'm",
+    "sub": "Computer Science Student · Full-Stack Developer · Data Analytics Enthusiast",
+    "desc": "I build modern web applications and interactive data visualizations, and I'm looking for an internship or working-student position in software development and IT.",
+    "contact": "Contact me",
+    "resume": "Download my resume"
+  },
+  "skills": {
+    "title": "What I do",
+    "sub": "COMPUTER SCIENCE STUDENT WHO LOVES EXPLORING THE WHOLE TECH STACK",
+    "items": [
+      "Develop modern front ends and user interfaces for web applications",
+      "Build backend services, REST APIs and databases with Java/Spring Boot and PostgreSQL",
+      "Prepare data and turn it into interactive dashboards with Power BI and D3.js"
+    ]
+  },
+  "prof": {
+    "title": "Proficiency",
+    "sub": "My strengths at a glance",
+    "items": [
+      "IT Security",
+      "Frontend",
+      "Backend",
+      "UX/UI Design",
+      "Data Visualization",
+      "Data Processing",
+      "IT Support"
+    ]
+  },
+  "edu": {
+    "title": "Education",
+    "school": "Brandenburg University of Applied Sciences",
+    "degree": "B.Sc. Computer Science",
+    "duration": "09/2024 – expected 08/2027",
+    "items": [
+      "Current status: 5th semester",
+      "Focus: Cloud & Mobile Computing, Intelligent Systems",
+      "Modules: Object-Oriented Programming (Java), Web Development, Databases, Algorithms & Data Structures, Knowledge Processing, Cloud Computing"
+    ]
+  },
+  "exp": {
+    "title": "Experience",
+    "role": "Cash Handler",
+    "meta": "Full-time · Potsdam, Brandenburg · 07/2025 – 12/2025",
+    "items": [
+      "Counting and sorting cash, packing and preparing it for transport",
+      "Recording financial reports for major clients (Deutsche Bank, Commerzbank, Sparkasse, Edeka) for every cash packing and unpacking",
+      "Secure handling of sensitive data and valuables; teamwork under time pressure"
+    ]
+  },
+  "cert": {
+    "title": "Certificates",
+    "view": "View certificate",
+    "progress": "In progress",
+    "items": [
+      {
+        "name": "Excel Business Intelligence: Power Query, Power Pivot & DAX",
+        "desc": "Udemy · Data preparation and analysis with Excel"
+      },
+      {
+        "name": "Programming Using Java",
+        "desc": "Udemy · Java programming fundamentals"
+      },
+      {
+        "name": "Certificate of Attendance AI Competencies",
+        "desc": "Brandenburg University of Applied Sciences"
+      },
+      {
+        "name": "The Ultimate IT Support Course for Technical Skills",
+        "desc": "Udemy · Troubleshooting, Windows 11/Server (Active Directory), Linux, Microsoft 365, networking, automation with PowerShell, Bash and Python"
+      },
+      {
+        "name": "The Ultimate DevOps Bootcamp",
+        "desc": "Udemy · Linux, Git, Docker, Kubernetes, Terraform and Ansible (Infrastructure as Code)"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "sub": "A selection of my work",
+    "repo": "Repository",
+    "live": "Live demo",
+    "more": "More Projects",
+    "items": [
+      {
+        "tag": "Data Analytics · Power BI",
+        "title": "NBA Analytics Dashboard",
+        "desc": "Data analysis project on NBA basketball data: data preparation, storage in a database, analysis with Power BI and automated deployment via CI/CD."
+      },
+      {
+        "tag": "Visualization · D3.js",
+        "title": "Interactive Map Visualization (Olympic Medal Data)",
+        "desc": "Interactive map of the distribution of European gold medals built with D3.js, GeoJSON and CSV data, including dynamic rendering and tooltips."
+      },
+      {
+        "tag": "Productivity · Full-Stack",
+        "title": "ClickUp von Clement",
+        "desc": "Web application for task and project management inspired by ClickUp, with its own REST API and persistent storage."
+      },
+      {
+        "tag": "Full-Stack · Web App",
+        "title": "Cameroon Fried Chicken (CFC)",
+        "desc": "Ordering platform for a restaurant concept with a digital menu, product configurator, shopping cart and a database schema for order workflows."
+      }
+    ]
+  },
+  "langs": {
+    "title": "Languages",
+    "sub": "Languages I can work in",
+    "items": [
+      {
+        "name": "German",
+        "level": "Fluent (C1)"
+      },
+      {
+        "name": "English",
+        "level": "Fluent (B2)"
+      },
+      {
+        "name": "French",
+        "level": "Native (C2)"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Me",
+    "sub": "Let's work together",
+    "text": "I'm looking for an internship or working-student position in software development and IT. Feel free to send me a message.",
+    "contact": "Contact me",
+    "resume": "Download my resume"
+  },
+  "footer": {
+    "note": "Design inspired by developerFolio (MIT)"
+  },
+  "top": "Back to top"
+}

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "Clement Yipdi – Étudiant en informatique & développeur"
+  },
+  "nav": {
+    "skills": "Skills",
+    "proficiency": "Compétences",
+    "education": "Études",
+    "experience": "Expériences",
+    "certificates": "Certificats",
+    "projects": "Projets",
+    "languages": "Langues",
+    "contact": "Contact"
+  },
+  "hero": {
+    "hi": "Salut, je suis",
+    "sub": "Étudiant en informatique · Développeur Full-Stack · Passionné de Data Analytics",
+    "desc": "Je crée des applications web modernes et des visualisations de données interactives, et je cherche un stage ou un poste d'étudiant en développement logiciel et IT.",
+    "contact": "Me contacter",
+    "resume": "Télécharger mon CV"
+  },
+  "skills": {
+    "title": "Ce que je fais",
+    "sub": "ÉTUDIANT EN INFORMATIQUE QUI AIME EXPLORER TOUTE LA STACK TECHNIQUE",
+    "items": [
+      "Développer des interfaces web modernes et des front-ends soignés",
+      "Concevoir des services backend, des API REST et des bases de données avec Java/Spring Boot et PostgreSQL",
+      "Préparer les données et les transformer en tableaux de bord interactifs avec Power BI et D3.js"
+    ]
+  },
+  "prof": {
+    "title": "Compétences",
+    "sub": "Mes points forts en un coup d'œil",
+    "items": [
+      "Cybersécurité",
+      "Frontend",
+      "Backend",
+      "Design UX/UI",
+      "Visualisation de données",
+      "Traitement de données",
+      "Support IT"
+    ]
+  },
+  "edu": {
+    "title": "Études",
+    "school": "Technische Hochschule Brandenburg",
+    "degree": "B.Sc. Informatique",
+    "duration": "09/2024 – fin prévue 08/2027",
+    "items": [
+      "Statut actuel : 5e semestre",
+      "Spécialisations : Cloud & Mobile Computing, systèmes intelligents",
+      "Modules : programmation orientée objet (Java), développement web, bases de données, algorithmes et structures de données, traitement des connaissances, Cloud Computing"
+    ]
+  },
+  "exp": {
+    "title": "Expériences",
+    "role": "Opérateur de traitement de fonds",
+    "meta": "Temps plein · Potsdam, Brandebourg · 07/2025 – 12/2025",
+    "items": [
+      "Comptage et tri d'espèces, emballage et préparation pour le transport",
+      "Établissement de rapports financiers pour de grands clients (Deutsche Bank, Commerzbank, Sparkasse, Edeka) lors de chaque emballage ou déballage de fonds",
+      "Manipulation sécurisée de données et de valeurs sensibles ; travail en équipe sous pression"
+    ]
+  },
+  "cert": {
+    "title": "Certificats",
+    "view": "Voir le certificat",
+    "progress": "En cours",
+    "items": [
+      {
+        "name": "Excel Business Intelligence: Power Query, Power Pivot & DAX",
+        "desc": "Udemy · Préparation et analyse de données avec Excel"
+      },
+      {
+        "name": "Programming Using Java",
+        "desc": "Udemy · Bases de la programmation Java"
+      },
+      {
+        "name": "Certificate of Attendance AI Competencies",
+        "desc": "Technische Hochschule Brandenburg"
+      },
+      {
+        "name": "The Ultimate IT Support Course for Technical Skills",
+        "desc": "Udemy · Dépannage, Windows 11/Server (Active Directory), Linux, Microsoft 365, réseaux, automatisation avec PowerShell, Bash et Python"
+      },
+      {
+        "name": "The Ultimate DevOps Bootcamp",
+        "desc": "Udemy · Linux, Git, Docker, Kubernetes, Terraform et Ansible (Infrastructure as Code)"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projets",
+    "sub": "Une sélection de mes réalisations",
+    "repo": "Dépôt",
+    "live": "Démo live",
+    "more": "Plus de projets",
+    "items": [
+      {
+        "tag": "Data Analytics · Power BI",
+        "title": "NBA Analytics Dashboard",
+        "desc": "Projet d'analyse de données de basket NBA : préparation des données, stockage en base de données, analyse avec Power BI et déploiement automatisé via CI/CD."
+      },
+      {
+        "tag": "Visualisation · D3.js",
+        "title": "Interactive Map Visualization (Olympic Medal Data)",
+        "desc": "Carte interactive de la répartition des médailles d'or européennes avec D3.js, GeoJSON et données CSV, avec rendu dynamique et infobulles."
+      },
+      {
+        "tag": "Productivité · Full-Stack",
+        "title": "ClickUp von Clement",
+        "desc": "Application web de gestion de tâches et de projets inspirée de ClickUp, avec sa propre API REST et un stockage persistant."
+      },
+      {
+        "tag": "Full-Stack · Web App",
+        "title": "Cameroon Fried Chicken (CFC)",
+        "desc": "Plateforme de commande pour un concept de restauration avec menu numérique, configurateur de produits, panier et schéma de base de données pour les commandes."
+      }
+    ]
+  },
+  "langs": {
+    "title": "Langues",
+    "sub": "Les langues dans lesquelles je peux travailler",
+    "items": [
+      {
+        "name": "Allemand",
+        "level": "Courant (C1)"
+      },
+      {
+        "name": "Anglais",
+        "level": "Courant (B2)"
+      },
+      {
+        "name": "Français",
+        "level": "Langue maternelle (C2)"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "sub": "Travaillons ensemble",
+    "text": "Je cherche un stage ou un poste d'étudiant en développement logiciel et IT. N'hésite pas à m'écrire.",
+    "contact": "Me contacter",
+    "resume": "Télécharger mon CV"
+  },
+  "footer": {
+    "note": "Design inspiré de developerFolio (MIT)"
+  },
+  "top": "Haut de page"
+}
