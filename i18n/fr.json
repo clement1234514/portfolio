@@ -15,7 +15,7 @@
   "hero": {
     "hi": "Salut, je suis",
     "sub": "Étudiant en informatique · Développeur Full-Stack · Passionné de Data Analytics",
-    "desc": "Je crée des applications web modernes et des visualisations de données interactives, et je cherche un stage ou un poste d'étudiant en développement logiciel et IT.",
+    "desc": "Je crée des applications web modernes et des visualisations de données interactives. Je travaille actuellement comme étudiant salarié au support IT de l'IQTIG et je cherche en plus un stage en développement logiciel et IT.",
     "contact": "Me contacter",
     "resume": "Télécharger mon CV"
   },
@@ -54,12 +54,28 @@
   },
   "exp": {
     "title": "Expériences",
-    "role": "Opérateur de traitement de fonds",
-    "meta": "Temps plein · Potsdam, Brandebourg · 07/2025 – 12/2025",
-    "items": [
-      "Comptage et tri d'espèces, emballage et préparation pour le transport",
-      "Établissement de rapports financiers pour de grands clients (Deutsche Bank, Commerzbank, Sparkasse, Edeka) lors de chaque emballage ou déballage de fonds",
-      "Manipulation sécurisée de données et de valeurs sensibles ; travail en équipe sous pression"
+    "current": "Actuel",
+    "jobs": [
+      {
+        "role": "Support IT (étudiant salarié)",
+        "meta": "Étudiant salarié · Berlin · depuis 12/2026",
+        "items": [
+          "Premier interlocuteur des utilisateurs internes au helpdesk sur site",
+          "Prise en charge des signalements de pannes et des demandes de service par téléphone, e-mail et système de tickets",
+          "Installation, configuration et support d'ordinateurs de bureau, de portables et d'imprimantes",
+          "Analyse des problèmes, recherche de solutions et résolution des incidents en coordination avec l'administration système IT",
+          "Soutien lors d'événements en présentiel, de conférences en ligne et de formats hybrides"
+        ]
+      },
+      {
+        "role": "Opérateur de traitement de fonds",
+        "meta": "Temps plein · Potsdam, Brandebourg · 07/2025 – 12/2025",
+        "items": [
+          "Comptage et tri d'espèces, emballage et préparation pour le transport",
+          "Établissement de rapports financiers pour de grands clients (Deutsche Bank, Commerzbank, Sparkasse, Edeka) lors de chaque emballage ou déballage de fonds",
+          "Manipulation sécurisée de données et de valeurs sensibles ; travail en équipe sous pression"
+        ]
+      }
     ]
   },
   "cert": {
@@ -139,7 +155,7 @@
   "contact": {
     "title": "Contact",
     "sub": "Travaillons ensemble",
-    "text": "Je cherche un stage ou un poste d'étudiant en développement logiciel et IT. N'hésite pas à m'écrire.",
+    "text": "Je travaille comme étudiant salarié au support IT de l'IQTIG et je cherche en plus un stage en développement logiciel et IT. N'hésite pas à m'écrire.",
     "contact": "Me contacter",
     "resume": "Télécharger mon CV"
   },

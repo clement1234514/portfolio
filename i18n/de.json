@@ -15,7 +15,7 @@
   "hero": {
     "hi": "Hi, ich bin",
     "sub": "Informatik-Student · Full-Stack-Entwickler · Data-Analytics-Enthusiast",
-    "desc": "Ich baue moderne Webanwendungen und interaktive Datenvisualisierungen und suche ein Praktikum oder eine Werkstudentenstelle in der Softwareentwicklung und IT.",
+    "desc": "Ich baue moderne Webanwendungen und interaktive Datenvisualisierungen. Derzeit arbeite ich als Werkstudent im IT-Support beim IQTIG und suche zusätzlich ein Praktikum in der Softwareentwicklung und IT.",
     "contact": "Kontakt",
     "resume": "Lebenslauf herunterladen"
   },
@@ -54,12 +54,28 @@
   },
   "exp": {
     "title": "Erfahrungen",
-    "role": "Geldbearbeiter",
-    "meta": "Vollzeit · Potsdam, Brandenburg · 07/2025 – 12/2025",
-    "items": [
-      "Zählung und Sortierung von Bargeld sowie Verpackung und Vorbereitung für den Transport",
-      "Erfassung von Finanzberichten für Großkunden (Deutsche Bank, Commerzbank, Sparkasse, Edeka) bei jeder Geldein- und -auspackung",
-      "Sicherer Umgang mit sensiblen Daten und Werten; Arbeiten im Team unter Zeitdruck"
+    "current": "Aktuell",
+    "jobs": [
+      {
+        "role": "IT-Support (Werkstudent)",
+        "meta": "Werkstudent · Berlin · seit 12/2026",
+        "items": [
+          "Erste Anlaufstelle für interne Benutzer im User-Helpdesk vor Ort",
+          "Annahme von Störungsmeldungen und Serviceanfragen per Telefon, E-Mail und Ticketsystem",
+          "Installation, Konfiguration und Support von Desktops, Notebooks und Druckern",
+          "Problemanalyse, Lösungsfindung und Störungsbeseitigung in Abstimmung mit der IT-Systemadministration",
+          "Unterstützung bei Präsenzveranstaltungen, Online-Konferenzen und hybriden Formaten"
+        ]
+      },
+      {
+        "role": "Geldbearbeiter",
+        "meta": "Vollzeit · Potsdam, Brandenburg · 07/2025 – 12/2025",
+        "items": [
+          "Zählung und Sortierung von Bargeld sowie Verpackung und Vorbereitung für den Transport",
+          "Erfassung von Finanzberichten für Großkunden (Deutsche Bank, Commerzbank, Sparkasse, Edeka) bei jeder Geldein- und -auspackung",
+          "Sicherer Umgang mit sensiblen Daten und Werten; Arbeiten im Team unter Zeitdruck"
+        ]
+      }
     ]
   },
   "cert": {
@@ -139,7 +155,7 @@
   "contact": {
     "title": "Kontakt",
     "sub": "Lass uns zusammenarbeiten",
-    "text": "Ich suche ein Praktikum oder eine Werkstudentenstelle in Softwareentwicklung und IT. Schreib mir gerne eine Nachricht.",
+    "text": "Ich arbeite als Werkstudent im IT-Support beim IQTIG und suche zusätzlich ein Praktikum in Softwareentwicklung und IT. Schreib mir gerne eine Nachricht.",
     "contact": "Kontakt",
     "resume": "Lebenslauf herunterladen"
   },

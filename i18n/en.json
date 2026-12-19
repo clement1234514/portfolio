@@ -15,7 +15,7 @@
   "hero": {
     "hi": "Hi, I'm",
     "sub": "Computer Science Student · Full-Stack Developer · Data Analytics Enthusiast",
-    "desc": "I build modern web applications and interactive data visualizations, and I'm looking for an internship or working-student position in software development and IT.",
+    "desc": "I build modern web applications and interactive data visualizations. I currently work as a working student in IT support at IQTIG and I'm additionally looking for an internship in software development and IT.",
     "contact": "Contact me",
     "resume": "Download my resume"
   },
@@ -54,12 +54,28 @@
   },
   "exp": {
     "title": "Experience",
-    "role": "Cash Handler",
-    "meta": "Full-time · Potsdam, Brandenburg · 07/2025 – 12/2025",
-    "items": [
-      "Counting and sorting cash, packing and preparing it for transport",
-      "Recording financial reports for major clients (Deutsche Bank, Commerzbank, Sparkasse, Edeka) for every cash packing and unpacking",
-      "Secure handling of sensitive data and valuables; teamwork under time pressure"
+    "current": "Current",
+    "jobs": [
+      {
+        "role": "IT Support (Working Student)",
+        "meta": "Working student · Berlin · since 12/2026",
+        "items": [
+          "First point of contact for internal users at the on-site user helpdesk",
+          "Handling incident reports and service requests by phone, email and ticket system",
+          "Installation, configuration and support of desktops, notebooks and printers",
+          "Problem analysis, troubleshooting and incident resolution in coordination with IT system administration",
+          "Support for on-site events, online conferences and hybrid formats"
+        ]
+      },
+      {
+        "role": "Cash Handler",
+        "meta": "Full-time · Potsdam, Brandenburg · 07/2025 – 12/2025",
+        "items": [
+          "Counting and sorting cash, packing and preparing it for transport",
+          "Recording financial reports for major clients (Deutsche Bank, Commerzbank, Sparkasse, Edeka) for every cash packing and unpacking",
+          "Secure handling of sensitive data and valuables; teamwork under time pressure"
+        ]
+      }
     ]
   },
   "cert": {
@@ -139,7 +155,7 @@
   "contact": {
     "title": "Contact Me",
     "sub": "Let's work together",
-    "text": "I'm looking for an internship or working-student position in software development and IT. Feel free to send me a message.",
+    "text": "I work as a working student in IT support at IQTIG and I'm additionally looking for an internship in software development and IT. Feel free to send me a message.",
     "contact": "Contact me",
     "resume": "Download my resume"
   },

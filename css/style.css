@@ -52,10 +52,12 @@ img{max-width:100%}a{color:inherit}
 .edu-school{margin:0;font-size:28px;font-weight:700}.edu-sub{margin:.5rem 0 0;font-weight:700;font-size:19px}.edu-dur{margin:.3rem 0 0;font-size:18px;color:var(--sub)}
 .edu-line{max-width:720px;margin:24px auto 0;border-top:2px solid var(--border);transition:border-color .6s}.edu-card:hover+.edu-line{border-color:var(--edu-b)}
 /* experience */
+.exp-grid{display:flex;flex-wrap:wrap;gap:30px;justify-content:center;align-items:flex-start;margin-top:30px}.exp-grid .exp-card{margin:0;flex:1 1 400px;max-width:520px}
 .exp-card{position:relative;max-width:520px;margin:30px auto 0;background:var(--card);border:1px solid var(--border);border-radius:10px;box-shadow:0 10px 30px -15px var(--shadow);transition:box-shadow .3s}
 .exp-card:hover{box-shadow:0 20px 30px -10px var(--shadow)}
 .exp-banner{height:11rem;border-radius:10px 10px 0 0;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.45)),linear-gradient(135deg,#ffd100,#8a6d00);display:flex;justify-content:center;padding-top:1.2rem}
-.exp-banner span{color:#fff;font-size:25px;font-weight:700}
+.exp-banner.iqtig{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.3)),linear-gradient(135deg,#0a7a78,#03403f)}.exp-banner .badge{top:12px;right:12px}
+.exp-banner>span:first-child{color:#fff;font-size:25px;font-weight:700}
 .exp-logo{position:absolute;left:50%;top:7rem;transform:translateX(-50%);width:8rem;height:8rem;border-radius:50%;object-fit:cover;box-shadow:0 .5rem 1rem rgba(0,0,0,.3);border:3px solid var(--card)}
 .exp-body{padding:5rem 1.6rem 1.6rem}.exp-body h3{margin:0;text-align:center;font-size:24px}.exp-meta{text-align:center;color:var(--sub);margin:.3rem 0 1rem}
 /* certificates + projects cards */
